@@ -12,7 +12,7 @@ Initial Goals for the project:
 
 1. Have flex sensors control the steering in the left and right motion.
 
-What I actually accomplished is everything from bullets 1-3 above. Now, don't mistake this for not knowing how to improve this to do all 4 bullets. The only reason I was unable to incorporate the steering was because the motor was either defective or their was not enough on-board power to run two DC motors from the Motor driver chip. It uses the same code and as the other DC motor accept I would send the message left or right to the receiving code instead of forward or reverse. It would then process this and set the digital pins to high or low depending on which way it was turning. In the following sections I will describe my approach to the code and the added value. 
+What I actually accomplished is everything from bullets 1-3 above. Now, don't mistake this for not knowing how to improve this to do all 4 bullets. The only reason I was unable to incorporate the steering was because the motor was either defective or their was not enough on-board power to run two DC motors from the Motor driver chip. It uses the same code as the other DC motor except I would send the message _LEFT_ or _RIGHT_ to the receiving code instead of forward or reverse. It would then process this and set the digital pins to high or low depending on which way it was turning. In the following sections I will describe my approach to the code and the added value. 
 
 
 ###Setup For Transmitting
