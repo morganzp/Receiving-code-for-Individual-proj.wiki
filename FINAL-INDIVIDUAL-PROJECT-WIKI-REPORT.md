@@ -83,11 +83,12 @@ The added value is all of the transmitting code which was not too complicated to
 The same code would be used to make it steer to the right as well. Another thing to mention is that my device works with only a 50msec delay between readings which is clearly unnoticeable to a human being.  
 
 The added value to the receiving code was all the code that involved the use of the L293D motor driver chip below:
-`#define E2  10 // Enable Pin for motor 1`
 
-`#define I3 8  // Control pin 1 for motor `
+`#define E2  10 //Enable Pin for motor`
 
-`#define I4 9  // Control pin 2 for motor `
+`#define I3 8  //Control pins for the motor `
+
+`#define I4 9  //`
 
 `void setup() {`
 
@@ -99,14 +100,14 @@ The added value to the receiving code was all the code that involved the use of 
 
 Also the code above in the setup for receiving section was what I added as well which tells the motor which direction to run. The only reference code I used is pasted in the code section and is labelled as reference code. 
 
-Again, I want to expand this to steer as well as driving in both directions and I would also like to add some brighter LEDs that blink depending on the direction the car is going.
+Again, I want to expand this to steer as well as driving in both directions and I would also like to add some brighter LED's that blink depending on the direction the car is going.
 
 The range of the vehicle when testing was about 65 feet which I was very impressed with. This makes it a feasible toy to play with and has a comfortable but not large range of operation. 
 
 ###Parts Used and Total Cost 
-* 2-Arduino Uno Models
+* 2-Arduino UNO Models
 
-* 1-L293D Motor Driver IC
+* 1-L293D Motor Driver I.C.
 
 * 4-2.2"Flex Sensors
 
@@ -125,7 +126,7 @@ Even though I had or borrowed most of these parts, to start from scratch includi
 ###Total Time Dedicated
 * Getting blue-tooth devices to connect - 3 hrs
 
-* Figuring out the L293D IC - 2 hours
+* Figuring out the L293D I.C. - 2 hours
 
 * Figuring our flex sensor values and mapping - 1.5 hrs
 
@@ -136,7 +137,9 @@ Even though I had or borrowed most of these parts, to start from scratch includi
 In total, I roughly spent about 15 hours on my final individual project which includes tweaking the mapped analog input values and range testing and figuring out how to connect my two arduino boards. 
 
 ###References
-[http://www.martyncurrey.com/arduino-to-arduino-by-bluetooth/](http://www.martyncurrey.com/arduino-to-arduino-by-bluetooth/)
+1. [http://www.martyncurrey.com/arduino-to-arduino-by-bluetooth/](http://www.martyncurrey.com/arduino-to-arduino-by-bluetooth/)
+
+1. [http://www.instructables.com/id/Remotely-Control-LED-using-HC-05-Bluetooth-Arduino/?ALLSTEPS](http://www.instructables.com/id/Remotely-Control-LED-using-HC-05-Bluetooth-Arduino/?ALLSTEPS)
 
 
 
