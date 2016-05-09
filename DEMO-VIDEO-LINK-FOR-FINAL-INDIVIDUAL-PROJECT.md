@@ -1,1 +1,1 @@
-There appears to be no way that I can easily upload a video so I made a link to a google doc video that I will share with you and Tyler. Let me know if it works, else I can easily email you the video. 
+There appears to be no way that I can easily upload a video so I made a link to a google doc video that I will share with you and Tyler. Let me know if it works, else I can easily email you the video. [https://drive.google.com/drive/u/1/folders/0B7O_thkBApl3RDJoWnVGQmEyNFE](https://drive.google.com/drive/u/1/folders/0B7O_thkBApl3RDJoWnVGQmEyNFE).
